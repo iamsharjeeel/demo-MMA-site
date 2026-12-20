@@ -5,6 +5,7 @@
 - Built a standalone Underground Kings MMA multi-page Next.js site from MMA content on newtownpi.com
 - Wired free-trial/contact forms to `/api/lead` with optional `GHL_WEBHOOK_URL`
 - Prepared for a new Vercel project on this repo
+- Home hero: removed duplicate logo; vertically centered copy so heading + paragraph fit above the fold
 
 ## Why
 

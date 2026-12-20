@@ -5,7 +5,7 @@ import { adultPrograms, site, testimonials, youthPrograms } from "@/data/content
 export default function HomePage() {
   return (
     <>
-      <section className="relative isolate min-h-[100svh] overflow-hidden">
+      <section className="relative isolate flex min-h-[100svh] flex-col overflow-hidden">
         <Image
           src="/images/hero/mma-center.jpg"
           alt="Underground Kings MMA training center"
@@ -17,19 +17,11 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-[linear-gradient(105deg,rgba(7,7,7,0.94)_0%,rgba(7,7,7,0.7)_45%,rgba(7,7,7,0.28)_100%)]" />
         <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(7,7,7,0.45)_0%,transparent_35%,rgba(7,7,7,0.9)_100%)]" />
 
-        <div className="container relative flex min-h-[100svh] flex-col justify-end pb-20 pt-28">
-          <Image
-            src="/images/brand/logo-gold.png"
-            alt={site.brand}
-            width={280}
-            height={110}
-            className="animate-rise mb-6 h-auto w-[min(280px,70vw)]"
-            priority
-          />
-          <h1 className="animate-rise-delay font-display max-w-4xl text-[clamp(3rem,9vw,6.5rem)] leading-[0.88] text-ink">
+        <div className="container relative z-10 flex flex-1 flex-col justify-center py-16 md:py-20">
+          <h1 className="animate-rise font-display max-w-4xl text-[clamp(2.75rem,7vw,5.5rem)] leading-[0.9] text-ink">
             {site.tagline}
           </h1>
-          <p className="animate-rise-delay-2 mt-5 max-w-xl text-base leading-relaxed text-[rgba(244,240,230,0.84)] md:text-lg">
+          <p className="animate-rise-delay mt-5 max-w-xl text-base leading-relaxed text-[rgba(244,240,230,0.84)] md:text-lg">
             Led by former UFC and Bellator Champion Eddie Alvarez, Underground Kings offers
             world-class MMA coaching in a welcoming, family-oriented environment.
           </p>
