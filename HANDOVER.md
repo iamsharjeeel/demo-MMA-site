@@ -34,6 +34,12 @@ YouTube demo of an MMA site split out from the broader NPI WordPress property.
 - Private investigation content (none found under newtownpi.com MMA crawl)
 - Private staff emails / API keys / live webhook URLs
 
+## Deployed
+
+- Vercel project: `demo-mma-site`
+- Production URL: https://demo-mma-site.vercel.app
+- GitHub: https://github.com/iamsharjeeel/demo-MMA-site (branch `main`)
+
 ## Pending
 
 - Set `GHL_WEBHOOK_URL` in Vercel only when ready to forward leads
